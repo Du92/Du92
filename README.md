@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="Duvier Suárez-Fontanella — Software Engineering and Computational Physics" width="100%" />
+  <img src="assets/logo.png" alt="Duvier Suárez-Fontanella — Software Engineering and Computational Physics" width="70%" />
 </p>
 
 <p align="center">
